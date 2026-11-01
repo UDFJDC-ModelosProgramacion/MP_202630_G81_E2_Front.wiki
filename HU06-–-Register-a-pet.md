@@ -1,4 +1,5 @@
 # HU06 – Register a pet
+> Luna A. Sandoval
 ## Description
 As a shelter administrator, I want to register a pet together with its arrival event so that it can be offered for adoption.
 ## Acceptance criteria:
