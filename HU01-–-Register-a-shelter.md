@@ -20,24 +20,42 @@ CT3. Role permissions: Create, edit and delete actions are only shown to the rol
 
 CT4. Forms: Required fields are marked and validated on the client before submitting. The backend still validates. Dates are shown as a day, without time.
 
-Mock ups:
-<img width="1280" height="832" alt="image" src="https://github.com/user-attachments/assets/325da129-06a5-4414-9e8a-79a12f1b30e3" />
-<img width="1600" height="1280" alt="image" src="https://github.com/user-attachments/assets/8a646079-5a5e-46f5-935a-2c2cc046edb4" />
+## Mock ups:
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/325da129-06a5-4414-9e8a-79a12f1b30e3" alt="Mock up 1" width="520">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8a646079-5a5e-46f5-935a-2c2cc046edb4" alt="Mock up 2" width="420">
+</p>
 
 ### Implementation Date:
 Advance on 10/31/2026
 Commit 2311f76
 
 ### Jenkins and SonarQube State
-<img width="1832" height="1031" alt="image" src="https://github.com/user-attachments/assets/2ad704d5-079c-432f-8a72-d855d52c8ae2" />
-<img width="1843" height="887" alt="image" src="https://github.com/user-attachments/assets/f73976eb-19a6-46ca-80bd-855fe44120cc" />
-<img width="1842" height="997" alt="image" src="https://github.com/user-attachments/assets/06f339be-a4d2-49f4-865d-aa3607baac95" />
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2ad704d5-079c-432f-8a72-d855d52c8ae2" alt="Jenkins and SonarQube state 1" width="650">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f73976eb-19a6-46ca-80bd-855fe44120cc" alt="Jenkins and SonarQube state 2" width="650">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/06f339be-a4d2-49f4-865d-aa3607baac95" alt="Jenkins and SonarQube state 3" width="650">
+</p>
 
 ## Page on Front
-<img width="1840" height="1066" alt="image" src="https://github.com/user-attachments/assets/b32d77b8-9dab-45a3-ae31-622a31c93d61" />
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b32d77b8-9dab-45a3-ae31-622a31c93d61" alt="Shelter registration page" width="650">
+</p>
 
 # After dialogs Implementation:
-<img width="1845" height="1070" alt="Captura de pantalla 2026-11-01 154722" src="https://github.com/user-attachments/assets/846b96bf-4e31-4f1c-80ad-a49d89c17183" />
-<img width="1841" height="1056" alt="Captura de pantalla 2026-11-01 154758" src="https://github.com/user-attachments/assets/c1fb79bd-ad05-4e8b-86da-9092ae2837d5" />
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/846b96bf-4e31-4f1c-80ad-a49d89c17183" alt="Registration page after dialogs implementation 1" width="650">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c1fb79bd-ad05-4e8b-86da-9092ae2837d5" alt="Registration page after dialogs implementation 2" width="650">
+</p>
