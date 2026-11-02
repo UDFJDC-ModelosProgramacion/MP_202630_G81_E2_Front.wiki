@@ -14,26 +14,51 @@ The admission date cannot be in the future. The date picker stops at today and, 
 8. When created (201), a confirmation is shown and the pet's profile opens (HU08).
 9. Only the shelter administrator sees the register option.
 - Meets CT1 to CT4.
-CT1. Backend errors: 404 and 412 responses are shown with the message returned by the backend (apierror.message) in a visible alert. The form keeps what the user typed.
-CT2. Screen states: A loading indicator is shown while data is fetched. An empty list shows an explanatory message, because the backend answers 200 with an empty list rather than a message.
-CT3. Role permissions: Create, edit and delete actions are only shown to the roles authorized in each story. Every delete action asks for confirmation.
-CT4. Forms: Required fields are marked and validated on the client before submitting. The backend still validates. Dates are shown as a day, without time.
-Mock ups:
-<img width="1280" height="832" alt="image" src="https://github.com/user-attachments/assets/9805fc7e-b886-4a4d-a67b-78e84e9c1646" />
-<img width="2560" height="3360" alt="image" src="https://github.com/user-attachments/assets/efc78d8f-b09f-4249-bd6c-e85476470a80" />
 
-### Implmentation Date:
+CT1. Backend errors: 404 and 412 responses are shown with the message returned by the backend (apierror.message) in a visible alert. The form keeps what the user typed.
+
+CT2. Screen states: A loading indicator is shown while data is fetched. An empty list shows an explanatory message, because the backend answers 200 with an empty list rather than a message.
+
+CT3. Role permissions: Create, edit and delete actions are only shown to the roles authorized in each story. Every delete action asks for confirmation.
+
+CT4. Forms: Required fields are marked and validated on the client before submitting. The backend still validates. Dates are shown as a day, without time.
+
+## Mock ups:
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9805fc7e-b886-4a4d-a67b-78e84e9c1646" alt="Mock up 1" width="520">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/efc78d8f-b09f-4249-bd6c-e85476470a80" alt="Mock up 2" width="380">
+</p>
+
+### Implementation Date:
 Advance on 10/30/2026
 Commit 76fdc11
 
-### Jenkis and SonarQube State
-<img width="1832" height="1007" alt="image" src="https://github.com/user-attachments/assets/1942abdb-6281-4804-ad00-bb7cee811f35" />
-<img width="1831" height="1021" alt="image" src="https://github.com/user-attachments/assets/0353d3c6-63f5-42ac-b187-73cf9292c640" />
-<img width="1563" height="775" alt="image" src="https://github.com/user-attachments/assets/a177f6b7-2c05-4a30-872b-0ac07d902cc4" />
+### Jenkins and SonarQube State
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1942abdb-6281-4804-ad00-bb7cee811f35" alt="Jenkins and SonarQube state 1" width="650">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0353d3c6-63f5-42ac-b187-73cf9292c640" alt="Jenkins and SonarQube state 2" width="650">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a177f6b7-2c05-4a30-872b-0ac07d902cc4" alt="Jenkins and SonarQube state 3" width="650">
+</p>
 
 ## Page on Front
-<img width="1372" height="916" alt="image" src="https://github.com/user-attachments/assets/95f43477-800e-4051-b7ad-959f067032de" />
-<img width="1397" height="923" alt="image" src="https://github.com/user-attachments/assets/03b9fb60-9149-4567-8ce5-067e1f89eb02" />
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/95f43477-800e-4051-b7ad-959f067032de" alt="Pet registration page 1" width="620">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/03b9fb60-9149-4567-8ce5-067e1f89eb02" alt="Pet registration page 2" width="620">
+</p>
 
 # After dialogs Implementation:
-<img width="1837" height="1047" alt="Captura de pantalla 2026-11-01 155206" src="https://github.com/user-attachments/assets/61fa78ab-27d9-4e85-8355-ae0977798342" />
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/61fa78ab-27d9-4e85-8355-ae0977798342" alt="Pet registration page after dialogs implementation" width="650">
+</p>
