@@ -34,5 +34,10 @@ Commit 2311f76
 <img width="1842" height="997" alt="image" src="https://github.com/user-attachments/assets/06f339be-a4d2-49f4-865d-aa3607baac95" />
 
 
-### Page on Front
+## Page on Front
 <img width="1840" height="1066" alt="image" src="https://github.com/user-attachments/assets/b32d77b8-9dab-45a3-ae31-622a31c93d61" />
+
+
+# After dialogs Implementation:
+<img width="1845" height="1070" alt="Captura de pantalla 2026-11-01 154722" src="https://github.com/user-attachments/assets/846b96bf-4e31-4f1c-80ad-a49d89c17183" />
+<img width="1841" height="1056" alt="Captura de pantalla 2026-11-01 154758" src="https://github.com/user-attachments/assets/c1fb79bd-ad05-4e8b-86da-9092ae2837d5" />
