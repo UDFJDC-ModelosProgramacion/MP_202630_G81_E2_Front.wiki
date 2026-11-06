@@ -51,14 +51,16 @@ Commit 76fdc11
 ## Page on Front
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/95f43477-800e-4051-b7ad-959f067032de" alt="Pet registration page 1" width="620">
+  <img src="https://github.com/user-attachments/assets/c0a65303-bab0-41c8-a067-0798043c1d09" alt="Pet registration view 1" width="90%">
 </p>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/03b9fb60-9149-4567-8ce5-067e1f89eb02" alt="Pet registration page 2" width="620">
+  <img src="https://github.com/user-attachments/assets/f036891b-3439-4d03-9994-817cbf151e57" alt="Pet registration view 2" width="90%">
 </p>
-
-# After dialogs Implementation:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ba9e03d6-1c56-41c2-9490-0cc4c925e05b" alt="Pet registration view 3" width="90%">
+</p>
+## After dialogs Implementation:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/61fa78ab-27d9-4e85-8355-ae0977798342" alt="Pet registration page after dialogs implementation" width="650">
+  <img  alt="image" src="https://github.com/user-attachments/assets/6eee923f-7723-4f83-9498-f83f308edec7" width="90%">
 </p>
