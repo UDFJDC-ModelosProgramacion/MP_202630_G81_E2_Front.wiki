@@ -58,5 +58,8 @@ The issues reported by Sonar belong to the Veterinarians implementation. They ar
 ## Frontend Page
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/48ac0b54-1268-41be-9ee7-9f694957c477" alt="Shelter list page" width="90%">
+  <img src="https://github.com/user-attachments/assets/2570b6c6-048f-46df-90cd-34bf0f0cae76" alt="Shelter List view" width="90%">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5e74cc5e-c758-46c1-93f9-ef2b2c25b791"  alt="Shelter List view1" width="90%">
 </p>
