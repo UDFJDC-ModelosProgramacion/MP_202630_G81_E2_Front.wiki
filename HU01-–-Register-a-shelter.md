@@ -48,14 +48,14 @@ Commit 2311f76
 ## Page on Front
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b32d77b8-9dab-45a3-ae31-622a31c93d61" alt="Shelter registration page" width="650">
+  <img src="https://github.com/user-attachments/assets/fc777bbf-df2c-4b4a-b5c6-9bcad5a785f6" alt="Register Shleter view" width="90%">
 </p>
 
 # After dialogs Implementation:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/846b96bf-4e31-4f1c-80ad-a49d89c17183" alt="Registration page after dialogs implementation 1" width="650">
+  <img src="https://github.com/user-attachments/assets/1568ad42-a1df-4e4d-a5d9-355b2da3a0e2" alt="Confirmation of shelter register" width="90%">
 </p>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c1fb79bd-ad05-4e8b-86da-9092ae2837d5" alt="Registration page after dialogs implementation 2" width="650">
+  <img src="https://github.com/user-attachments/assets/c8f1116a-b0d8-4136-8472-72728807f41c" alt="Error dialog" width="90%">
 </p>
